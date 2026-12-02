@@ -1,0 +1,18 @@
+{
+  "name": "Product CRUD (.NET 8 + Vue)",
+  "image": "mcr.microsoft.com/devcontainers/dotnet:1-8.0",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": { "version": "22" }
+  },
+  "postCreateCommand": "cd frontend && npm install && cd ../backend && dotnet restore",
+  "forwardPorts": [5173],
+  "portsAttributes": {
+    "5173": { "label": "Frontend (Vue)", "onAutoForward": "openBrowser" },
+    "5000": { "label": "Backend (C# API)", "onAutoForward": "silent" }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-dotnettools.csharp", "Vue.volar"]
+    }
+  }
+}

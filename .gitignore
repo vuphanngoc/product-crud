@@ -1,0 +1,5 @@
+backend/bin/
+backend/obj/
+backend/app.db*
+frontend/node_modules/
+frontend/dist/
